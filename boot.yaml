@@ -1,0 +1,26 @@
+grpc:
+  - name: Auth
+    port: 8080
+    gwPort: 8081
+    enabled: true
+    enableReflection: true
+    enableRkGwOption: true
+    sw:
+      enabled: true
+    docs:
+      enabled: true
+    prom:
+      enabled: true
+    middleware:
+      logging:
+        enabled: true
+      prom:
+        enabled: true
+      meta:
+        enabled: true
+
+http:
+  health:
+    enabled: true
+    path: /health
+    port: 8082

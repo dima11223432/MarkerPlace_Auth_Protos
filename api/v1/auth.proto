@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package api.v1;
 
-option go_package = "github.com/dima11223432/MarkerPlaceAuthService/api/gen/v1;v1";
+option go_package = "github.com/dima11223432/MarketplaceAuthProtos/v1;v1";
 
 service Auth {
   rpc Login(LoginRequest) returns (LoginResponse);

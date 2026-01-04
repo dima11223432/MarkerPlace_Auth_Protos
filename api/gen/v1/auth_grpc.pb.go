@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.0
 // - protoc             (unknown)
-// source: v1/greeter.proto
+// source: v1/auth.proto
 
 package v1
 
@@ -191,5 +191,5 @@ var Auth_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "v1/greeter.proto",
+	Metadata: "v1/auth.proto",
 }

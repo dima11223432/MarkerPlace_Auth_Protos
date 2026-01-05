@@ -1,7 +1,7 @@
 grpc:
-  - name: Auth
-    port: 8080
-    gwPort: 8081
+  - name: auth
+    port: 8000
+    # gwPort: 8081
     enabled: true
     enableReflection: true
     enableRkGwOption: true
@@ -20,6 +20,8 @@ grpc:
         enabled: true
 
 http:
+  # Тут можно настроить дополнительные HTTP endpoints, если нужны
+  # Например, health check или админский REST API
   health:
     enabled: true
     path: /health
